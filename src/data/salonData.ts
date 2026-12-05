@@ -1,9 +1,15 @@
+import heroCampaignImg from '../assets/images/hero_indian_beauty_campaign_1795605089792.jpg';
+import salonInteriorImg from '../assets/images/salon_interior_luxury_1795605089919.jpg';
+import hairStudioImg from '../assets/images/hair_studio_portrait_1795605090284.jpg';
+import facialSanctuaryImg from '../assets/images/facial_sanctuary_portrait_1795605095009.jpg';
+import spaSanctuaryImg from '../assets/images/spa_wellness_sanctuary_1795605095891.jpg';
+
 export const SALON_IMAGES = {
-  heroCampaign: '/src/assets/images/hero_indian_beauty_campaign_1795605089792.jpg',
-  salonInterior: '/src/assets/images/salon_interior_luxury_1795605089919.jpg',
-  hairStudio: '/src/assets/images/hair_studio_portrait_1795605090284.jpg',
-  facialSanctuary: '/src/assets/images/facial_sanctuary_portrait_1795605095009.jpg',
-  spaSanctuary: '/src/assets/images/spa_wellness_sanctuary_1795605095891.jpg',
+  heroCampaign: heroCampaignImg,
+  salonInterior: salonInteriorImg,
+  hairStudio: hairStudioImg,
+  facialSanctuary: facialSanctuaryImg,
+  spaSanctuary: spaSanctuaryImg,
 } as const;
 
 export const BUSINESS_INFO = {
