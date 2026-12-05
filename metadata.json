@@ -1,0 +1,6 @@
+{
+  "name": "Kaaya Atelier – Luxury Indian Salon & Spa",
+  "description": "Experience bespoke hair styling, nail artistry, botanical facials, wellness spa rituals, and Indian bridal makeup at Kaaya Atelier in Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

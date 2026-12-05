@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum-deep: #120B12;
+  --color-plum-aubergine: #1E1521;
+  --color-plum-burgundy: #341F34;
+  --color-champagne: #FFEEC6;
+  --color-champagne-soft: #F5E1B3;
+  --color-champagne-muted: #D8C6A0;
+  --color-gold-antique: #BCB166;
+  --color-gold-bright: #CFC47A;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #120B12;
+    color: #FFEEC6;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #BCB166;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-sans);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #120B12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #341F34;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BCB166;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
